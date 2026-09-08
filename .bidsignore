@@ -3,3 +3,4 @@
 .DS_Store
 # lock files written by mne-bids during conversion
 *.lock
+.nemar/
