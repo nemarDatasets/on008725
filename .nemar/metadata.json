@@ -1,0 +1,39 @@
+{
+  "version": "2.0",
+  "dataset_id": "on008725",
+  "source": "openneuro",
+  "source_id": "ds008725",
+  "title": "Memtrain MEG",
+  "authors": {
+    "Rong, Boyan": {},
+    "Iliopoulos, Panagiotis": {},
+    "Düzel, Emrah": {},
+    "Cichy, Radoslaw Martin": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds008725.v1.0.2",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.9.0",
+  "recording_modality": [
+    "meg"
+  ],
+  "datatypes": [
+    "meg"
+  ],
+  "funding_references": [
+    {
+      "funder_name": "German Research Foundation (DFG) grant INST 272/297-2 (R.M.C.)"
+    },
+    {
+      "funder_name": "European Research Council (ERC) Consolidator Grant ERC-CoG-2024101123101"
+    }
+  ],
+  "acknowledgements": "We thank the HPC service of IKND, Otto-von-Guericke University Magdeburg, and FUB-IT, Freie Universität Berlin, for computing time and data storage, all participants for their efforts, and Lou Wenke and Sophia Enkler for help in behavioral data acquisition."
+}
