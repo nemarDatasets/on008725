@@ -1,32 +1,38 @@
 {
-    "Name": "Memtrain MEG",
-    "BIDSVersion": "1.9.0",
-    "DatasetType": "raw",
-    "License": "CC0",
-    "Authors": [
-        "Rong, Boyan",
-        "Iliopoulos, Panagiotis",
-        "Düzel, Emrah",
-        "Cichy, Radoslaw Martin"
-    ],
-    "Acknowledgements": "We thank the HPC service of IKND, Otto-von-Guericke University Magdeburg, and FUB-IT, Freie Universität Berlin, for computing time and data storage, all participants for their efforts, and Lou Wenke and Sophia Enkler for help in behavioral data acquisition.",
-    "HowToAcknowledge": "Please cite: Rong, B., Iliopoulos, P., Düzel, E. & Cichy, R. M. Mnemonic discrimination training changes human visual population code representations supporting behavior (in preparation).",
-    "Funding": [
-        "German Research Foundation (DFG) grant INST 272/297-2 (R.M.C.)",
-        "European Research Council (ERC) Consolidator Grant ERC-CoG-2024101123101"
-    ],
-    "EthicsApprovals": [
-        "Approved by the ethics committee of the University of Magdeburg. The study was designed and conducted in accordance with the Declaration of Helsinki and with the ethical and data security guidelines of the Otto-von-Guericke University Magdeburg and the German Center for Neurodegenerative Diseases (DZNE). All participants gave written consent for their participation."
-    ],
-    "ReferencesAndLinks": [
-        "https://osf.io/q84bz/"
-    ],
-    "GeneratedBy": [
-        {
-            "Name": "MNE-BIDS",
-            "CodeURL": "https://mne.tools/mne-bids/",
-            "Description": "Raw FIFF recordings converted to BIDS and anonymised with a single dataset-wide date offset."
-        }
-    ],
-    "DatasetDOI": "doi:10.18112/openneuro.ds008725.v1.0.2"
+  "Name": "Memtrain MEG",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC0",
+  "Authors": [
+    "Rong, Boyan",
+    "Iliopoulos, Panagiotis",
+    "Düzel, Emrah",
+    "Cichy, Radoslaw Martin"
+  ],
+  "Acknowledgements": "We thank the HPC service of IKND, Otto-von-Guericke University Magdeburg, and FUB-IT, Freie Universität Berlin, for computing time and data storage, all participants for their efforts, and Lou Wenke and Sophia Enkler for help in behavioral data acquisition.",
+  "HowToAcknowledge": "Please cite: Rong, B., Iliopoulos, P., Düzel, E. & Cichy, R. M. Mnemonic discrimination training changes human visual population code representations supporting behavior (in preparation).",
+  "Funding": [
+    "German Research Foundation (DFG) grant INST 272/297-2 (R.M.C.)",
+    "European Research Council (ERC) Consolidator Grant ERC-CoG-2024101123101"
+  ],
+  "EthicsApprovals": [
+    "Approved by the ethics committee of the University of Magdeburg. The study was designed and conducted in accordance with the Declaration of Helsinki and with the ethical and data security guidelines of the Otto-von-Guericke University Magdeburg and the German Center for Neurodegenerative Diseases (DZNE). All participants gave written consent for their participation."
+  ],
+  "ReferencesAndLinks": [
+    "https://osf.io/q84bz/"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "CodeURL": "https://mne.tools/mne-bids/",
+      "Description": "Raw FIFF recordings converted to BIDS and anonymised with a single dataset-wide date offset."
+    }
+  ],
+  "DatasetDOI": "10.82901/nemar.on008725",
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.18112/openneuro.ds008725.v1.0.2"
+    }
+  ],
+  "Version": "1.0.0"
 }
