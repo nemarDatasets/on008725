@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Memtrain MEG",
+  "description": "Raw continuous MEG recordings from 31 participants who viewed object images before and after eight weeks of web-based mnemonic discrimination training. Each participant completed two sessions (pre- and post-training) of passive viewing with an orthogonal target-detection task, using 96 object images split into trained and untrained sets. The data are unprocessed Elekta Neuromag TRIUX recordings, anonymised and organised in BIDS format.",
+  "methods_description": "Recorded on an Elekta Neuromag TRIUX system (306 channels: 204 planar gradiometers, 102 magnetometers) at 1000 Hz with a 0.03-330 Hz acquisition band-pass. Participants viewed 96 object images (48 trained, 48 untrained), each shown for 500 ms, with 30 repetitions per session across 15 runs. Hammer target images required a button press. Event onsets are taken from a photodiode-gated trigger. No filtering, MaxFilter, or epoching was applied.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -10,12 +12,27 @@
     "Düzel, Emrah": {},
     "Cichy, Radoslaw Martin": {}
   },
-  "related_identifiers": [
+  "keywords": [
     {
-      "identifier": "10.18112/openneuro.ds008725.v1.0.2",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "term": "MEG"
     },
+    {
+      "term": "mnemonic discrimination"
+    },
+    {
+      "term": "perceptual learning"
+    },
+    {
+      "term": "object recognition"
+    },
+    {
+      "term": "visual perception"
+    },
+    {
+      "term": "memory training"
+    }
+  ],
+  "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/on008725",
       "identifier_type": "URL",
@@ -25,6 +42,11 @@
       "identifier": "https://nemar.org/dataset/on008725",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds008725.v1.0.2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "funding_references": [
@@ -38,10 +60,10 @@
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "MEG Dataset",
   "modalities": [
     "meg"
   ],
-  "resource_type_specific": "MEG Dataset",
   "sizes": [
     "330 GB (194 files)"
   ],
@@ -52,31 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Raw continuous MEG recordings from 31 participants who viewed object images before and after eight weeks of web-based mnemonic discrimination training. Each participant completed two sessions (pre- and post-training), recorded on an Elekta Neuromag TRIUX system with 306 channels. The task was passive viewing with an orthogonal target-detection task, with 96 object images per session, half trained and half untrained.",
-  "methods_description": "Recordings were acquired on an Elekta Neuromag TRIUX (204 planar gradiometers, 102 magnetometers) at 1000 Hz with a 0.03-330 Hz acquisition band-pass. Participants viewed 96 object images (500 ms each, 7 degrees visual angle) with a 250-450 ms jittered inter-stimulus interval, over 15 runs per session. Hammer target images required a button press. Event onsets come from a photodiode-gated trigger. Data are unfiltered and not MaxFiltered; FIFF headers were anonymised with a fixed date offset.",
-  "keywords": [
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "mnemonic discrimination"
-    },
-    {
-      "term": "visual object perception"
-    },
-    {
-      "term": "training"
-    },
-    {
-      "term": "Memory",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
-    },
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    }
-  ],
-  "source_hash": "aa4745681ed2a85cece781ac4aa024292746585152c61e9435586c0bc6a87f5f"
+  "source_hash": "3a1d65aeb8397cdc7841fd048a75ba8c11c4c8dba0330a8fe84c5fecb585f5f9"
 }
