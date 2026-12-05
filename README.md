@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008725-blue)](https://doi.org/10.82901/nemar.on008725)
+
 # Memtrain MEG: raw recordings
 
 Raw MEG recorded while participants viewed object images before and after eight weeks
