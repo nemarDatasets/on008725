@@ -1,82 +1,39 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "dataset_id": "on008725",
+  "source": "openneuro",
+  "source_id": "ds008725",
   "title": "Memtrain MEG",
-  "description": "Raw continuous MEG recordings from 31 participants who viewed object images before and after eight weeks of web-based mnemonic discrimination training. Each participant completed two sessions (pre- and post-training) using an Elekta Neuromag TRIUX system. The passive viewing task with an orthogonal target-detection component included 48 trained and 48 untrained objects. The data are unprocessed, with only header anonymisation applied.",
-  "methods_description": "Recorded on an Elekta Neuromag TRIUX (306 channels: 204 planar gradiometers, 102 magnetometers) at 1000 Hz with a 0.03-330 Hz acquisition band-pass. Participants passively viewed 96 object images per session (500 ms, 7 degrees visual angle) with a 250-450 ms jittered inter-stimulus interval, each repeated 30 times over 15 runs. A hammer target image required a button press. Event onsets were derived from a photodiode-gated trigger.",
-  "license": "CC0",
-  "dataset_type": "raw",
   "authors": {
     "Rong, Boyan": {},
     "Iliopoulos, Panagiotis": {},
     "Düzel, Emrah": {},
     "Cichy, Radoslaw Martin": {}
   },
-  "keywords": [
-    {
-      "term": "MEG"
-    },
-    {
-      "term": "Magnetoencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D015225"
-    },
-    {
-      "term": "mnemonic discrimination"
-    },
-    {
-      "term": "visual object representation"
-    },
-    {
-      "term": "training"
-    },
-    {
-      "term": "Memory",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008568"
-    }
-  ],
+  "license": "CC0",
+  "dataset_type": "raw",
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds008725.v1.0.2",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/on008725",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/on008725",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
     }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.9.0",
+  "recording_modality": [
+    "meg"
+  ],
+  "datatypes": [
+    "meg"
   ],
   "funding_references": [
     {
-      "funder_name": "German Research Foundation (DFG)",
-      "award_number": "INST 272/297-2"
+      "funder_name": "German Research Foundation (DFG) grant INST 272/297-2 (R.M.C.)"
     },
     {
-      "funder_name": "European Research Council (ERC)",
-      "award_number": "ERC-CoG-2024101123101",
-      "award_title": "Consolidator Grant"
+      "funder_name": "European Research Council (ERC) Consolidator Grant ERC-CoG-2024101123101"
     }
   ],
-  "resource_type_general": "Dataset",
-  "resource_type_specific": "MEG Dataset",
-  "modalities": [
-    "meg"
-  ],
-  "sizes": [
-    "311 GB (169 files)"
-  ],
-  "formats": [
-    ".fif",
-    ".json",
-    ".md",
-    ".tsv"
-  ],
-  "source_hash": "aa4745681ed2a85cece781ac4aa024292746585152c61e9435586c0bc6a87f5f"
+  "acknowledgements": "We thank the HPC service of IKND, Otto-von-Guericke University Magdeburg, and FUB-IT, Freie Universität Berlin, for computing time and data storage, all participants for their efforts, and Lou Wenke and Sophia Enkler for help in behavioral data acquisition."
 }
